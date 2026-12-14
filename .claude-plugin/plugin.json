@@ -1,0 +1,10 @@
+{
+  "name": "who-locks",
+  "version": "0.1.0",
+  "description": "When an edit, delete or build fails because a file is in use, names the process holding it so Claude stops retrying blind.",
+  "author": { "name": "anvesh-pixel" },
+  "repository": "https://github.com/anvesh-pixel/claude-who-locks",
+  "license": "MIT",
+  "keywords": ["claude-code", "mod", "windows", "file-lock"],
+  "types": "./types/index.d.ts"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "claude-who-locks",
+  "owner": {
+    "name": "anvesh-pixel"
+  },
+  "metadata": {
+    "description": "When an edit, delete or build fails because a file is in use, names the process holding it so Claude stops retrying blind."
+  },
+  "plugins": [
+    {
+      "name": "who-locks",
+      "source": "./",
+      "description": "When an edit, delete or build fails because a file is in use, names the process holding it so Claude stops retrying blind."
+    }
+  ]
+}
