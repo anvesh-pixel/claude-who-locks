@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/banner.svg" width="100%" alt="Who Locks: finds who's sitting on your file"></p>
+
 # who-locks
 
 A [Claude Code](https://claude.com/claude-code) mod for "file in use" errors. When a delete, edit, move or build fails because another program has the file open, who-locks finds out which program it is and tells both you and Claude.
@@ -65,3 +67,7 @@ claude --plugin-dir .
 ## License
 
 MIT
+
+---
+
+Made by [Anveshh](https://github.com/anvesh-pixel). See my other little helpers there.
